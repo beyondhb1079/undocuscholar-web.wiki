@@ -1,6 +1,6 @@
 Welcome to the undocuscholar-web wiki!
 
-Add all sorts of information here! You can **bold** things, _italicize_ them, `write code`,
+You can add all sorts of information here using Markdown! You can **bold** things, _italicize_ them, `write code`,
 # big headers,
 ## medium headers,
 ### small headers,
@@ -26,4 +26,11 @@ with open('syntax_highlighting.txt') as f:
    lines = f.readlines()
    for l in lines:
       print(l)
+```
 
+Also | Tables | Too
+--- | --- | ---
+As | Long | as
+it | looks | right
+
+Click 'View'
