@@ -7,4 +7,12 @@ PyCharm | |
 # Frontend Development Tools
 Name | Download Instructions/Link | Notes
 --- | --- | ---
-Materialize | http://materializecss.com/ | Notes
+Materialize | http://materializecss.com/ | 
+
+# Additional Tools
+Name | Download Instructions/Link | Notes
+--- | --- | ---
+Bracets | bracets.io | 
+
+
+
