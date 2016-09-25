@@ -12,7 +12,7 @@ Materialize | http://materializecss.com/ |
 # Additional Tools
 Name | Download Instructions/Link | Notes
 --- | --- | ---
-Bracets | bracets.io | 
+Bracets | http://brackets.io | 
 
 
 
