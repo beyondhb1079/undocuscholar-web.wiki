@@ -7,7 +7,9 @@ ls|list files and directories
 cd _directory_|change the current directory to _directory_
 cd ..|change to parent directory
 pwd|display the path of the current directory
-git _command_|see Git cheatsheet [[here|Git-Cheatsheet]].
+git _command_|see this Git [[cheatsheet|https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf]].
+git checkout -b _name_ | Creates and checks out the branch _name_.
+git rebase master | Pull in the changes from the master branch and replays your work on top of it.
 
 ## Other useful ones
 Command|Meaning
