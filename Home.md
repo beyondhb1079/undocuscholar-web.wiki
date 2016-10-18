@@ -1,6 +1,6 @@
 Welcome to the undocuscholar-web wiki!
 
-You can add all sorts of information here using Markdown! You can **bold** things, _italicize_ them, `write code`,
+In GitHub you can write all sorts of formatting using Markdown! You can **bold** things, _italicize_ them, `write code`,
 # big headers,
 ## medium headers,
 ### small headers,
