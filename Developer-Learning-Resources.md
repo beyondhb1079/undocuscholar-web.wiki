@@ -1,8 +1,8 @@
-Whether you're new to coding or you're a seasoned developer, chances are you may not be familiar with something we use on the team. In general, there is core material everyone should become familiar with and team-specific material to be familiar with. We suggest you learn each section in the order provided as each section usually requires understanding of the previous ones. Various types of resources are provided. Some are interactive, others are video tutorials, and some are just tutorials. Once comfortable with a section, move on to the next one and ask @josueetcom for tasks you can work on using what you've learned.
+If you're new to coding or to the team, this page is for you. There is core material you should become familiar with and team-specific material as well. We suggest you learn each section in the order provided. Various types of resources are provided. At any point though you can still be a contributor so ask @josueetcom how you can help out.
 
 # Core Material
 ## 1. Programming Principles
-Do you know understand code? If you understand methods/functions, operators, parameters/arguments, if/else, for loops, while loops, operators, arrays, dictionaries/maps, and classes you're pretty much set. If not, there are plenty of free resources out there and these are some of the ones we recommend. See [[Team Specific Material|#team-specific-material]] to see what languages each team uses.
+Do you know code? If you understand methods/functions, operators, parameters/arguments, if/else, for loops, while loops, operators, arrays, dictionaries/maps, and objects you're pretty much set. If not, there are plenty of free resources out there and these are some of the ones we recommend. See [[Team Specific Material|#team-specific-material]] to see what languages each team uses.
 
 ### Codecademy
 [[Codecademy|http://www.codecademy.com]] uses interactive tutorials. Everything you learn is on their website, there are no downloads involved and is a great choice if you're looking to learn something fast.
@@ -31,7 +31,7 @@ There are other great websites for learning too. Feel free to try any of them ou
 [[More links here|http://learntocodewith.me/posts/code-for-free/]]
 
 ## 2. The Command Line
-The terminal/command line/unix is important to learn as it provides a way for us to manage things locally, automate tasks, and manage a computer on the other side of the internet. In general, the basics is all you really need to know. 
+The terminal/command line/unix is important to learn as it provides a way for us to manage things locally, automate tasks, and manage a computer on the other side of the internet. For our project though, you just need to be familiar with the basic commands [here](Terminal-Cheatsheet).
 
 ### Where To Follow Along
 **macOS/Linux**: Use your Terminal application (already installed).
@@ -46,13 +46,14 @@ The terminal/command line/unix is important to learn as it provides a way for us
 Git is essential for version control and collaboration. It's the reason why you're even reading this.
 
 ### Tutorials
-Like the command line, you just need to know the basics about Git and GitHub to start using it.
+Like the command line, you just need to know the basics about Git and GitHub to start using it. Our cheatsheet [here](Git-Cheatsheet).
 * Udacity's [[How to Use Git and GitHub|https://www.udacity.com/course/how-to-use-git-and-github--ud775]]
 * Codecademy's [[Learn Git|https://www.codecademy.com/learn/learn-git]] + [[GitHub Hello World|https://guides.github.com/activities/hello-world/]]
 * [[Git Simulation|https://try.github.io/levels/1/challenges/1]] + [[GitHub Hello World|https://guides.github.com/activities/hello-world/]]
 
 ### Reference
 Git is admittedly hard to grasp because there's so much you can do with it. So, check these out if you need help understanding how it works or remembering something
+* [[Our Cheatsheet|Git-Cheatsheet]]
 * [[Git - The Simple Guide|http://rogerdudler.github.io/git-guide/]]
 * [[Visual Git Guide|http://marklodato.github.io/visual-git-guide/index-en.html]]
 * [[Become a Git guru|https://www.atlassian.com/git/tutorials/]]
