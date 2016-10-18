@@ -33,4 +33,4 @@ Also | Tables | Too
 As | Long | as
 it | looks | right
 
-Click the `Edit` button to see how this was made!
+Click the [Edit](/Home/_edit) button to see how this was made!
