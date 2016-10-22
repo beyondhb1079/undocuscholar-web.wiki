@@ -41,7 +41,9 @@ Git + GitHub
 			- Check out the pages
 		- Pulse and Network show some data on contribution
 
-
+TODOs
+- Because of being able to comment and review pull requests and issues we can ALL contribute, even if we're still learning.
+- What is everyone going to work on?
 
 Development Tools
 	- Python 3.5
