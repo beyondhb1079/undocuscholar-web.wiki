@@ -1,0 +1,58 @@
+Meeting Agenda
+
+Introduction
+	- Name
+	- Year in School
+	- School
+	- Why you're a part of this team
+
+Team Access
+	- GitHub
+		- join the Beyond HB 1079 Organization
+	- Slack
+		- Join the Slack team
+		- Download the application and make sure you get notifications for @here comments.
+		- There's also desktop apps for Windows/Mac/Linux
+	- Google Drive
+		- Emails. Let's create a team directory on Google Drive for everyone's contact info
+	- undocuscholar@gmail.com forwarding
+
+Git + GitHub
+	- Basic Git terms.
+		- "Repository" - A place to store source code and how it's changed over time.
+			- The remote repository is basically the online place where we store our source code so that everyone can access it. In our case, it's on GitHub. 
+			- After cloning the remote repository, each of us have our own copy of it, referred to as local repositories.
+		- "Commit" - A snapshot of your code at a point in time.
+		- "Branch" - points to a specific commit.
+			- The master branch is essentially what we consider the release branch in that, whatever is there, that's what's live in undocuscholar.org. It points to our latest stable source code.
+			- Any other branch is what we'd call a feature branch. Any commits or changes to that branch don't affect the master branch, nor the live website, until its changes are merged into the master branch.
+		- These are terms to remember and have a basic understanding. You don't need to know Python or how to use Git to understand these terms and start contributing to the repository.
+
+	- GitHub Features
+		- Code - this essentially is a visualization of our Git repository
+			- Explore around with the buttons. 
+		- Issues -  like a TODO list, these are tasks to address in the project, whether they're bugs to fix, enhancements, feature requests, questions, or help wanted.
+			- OPEN issues haven't been fully addressed. CLOSED issues have
+			- Each issue has an author and assignee(s). The assignee(s) is the one responsible for doing the task.
+		- Pull Requests - these are requests to pull the changes from a feature branch into the master branch.
+			- View the file changes. Comment on code, pull request. Approve/Reject the request.
+		- Projects - uses what's called a Kanban board to manages the tasks we're doing
+		- Wiki - our documentation
+			- Check out the pages
+		- Pulse and Network show some data on contribution
+
+
+
+Development Tools
+	- Python 3.5
+		- Or a virtualenv w/Python 3.5 (PyCharm has virtualenv included)
+	- NodeJS (with npm)
+	- SQLite
+	- Pycharm or virtualenv
+		- There's free professional PyCharm downloads for students
+	- (Windows Only) Git Bash
+
+Optional Tools
+	- SourceTree or GitKraken
+		- allows you visualize Git and grasp it better
+
