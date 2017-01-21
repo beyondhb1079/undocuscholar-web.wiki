@@ -3,8 +3,8 @@ Welcome to the Wiki for the UndocuScholar project! Here you'll find documentatio
 UndocuScholar is a Web Application for providing resources to undocumented students, specifically, scholarships. A lot of undocumented students have difficulty finding the few scholarships they qualify for and our goal is to simplify that process and create a collaborative community that helps each other out with scholarships we find.
 
 ## Resources
-* [Getting Started (as a contributor)](/Getting-Started)
-* [Developer Learning Resources](/Developer-Learning-Resources)
-* [Developer Setup](/Dev-Setup)
-* [Developer Tools](/Dev-Tools)
-* [Git Workflow](/Git-Workflow)
+* [Getting Started (as a contributor)](Getting-Started)
+* [Developer Learning Resources](Developer-Learning-Resources)
+* [Developer Setup](Dev-Setup)
+* [Developer Tools](Dev-Tools)
+* [Git Workflow](Git-Workflow)
