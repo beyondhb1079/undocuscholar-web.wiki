@@ -1,6 +1,4 @@
-Welcome to the undocuscholar-web wiki!
-
-In GitHub you can write all sorts of formatting using Markdown! You can **bold** things, _italicize_ them, `write code`,
+In GitHub you can write all sorts of formatting using Markdown syntax! You can **bold** things, _italicize_ them, `write code`,
 # big headers,
 ## medium headers,
 ### small headers,
@@ -21,7 +19,7 @@ and
     code here with no syntax highlighting
 
 ```python
-# And highligthed code here
+# And highlighted code here
 with open('syntax_highlighting.txt') as f:
    lines = f.readlines()
    for l in lines:
@@ -33,4 +31,4 @@ Also | Tables | Too
 As | Long | as
 it | looks | right
 
-Click the [Edit](Home/_edit) button to see how this was made!
+Click the [Edit](Sample-Wiki-Page/_edit) button to see how this page was made!
