@@ -1,81 +1,54 @@
-If you're new to coding or to the team, this page is for you. There is core material you should become familiar with and team-specific material as well. We suggest you learn each section in the order provided. Various types of resources are provided. At any point though you can still be a contributor so ask @josueetcom how you can help out.
+**Note**: This page assumes you are familiar with coding, the terminal, and Git. Refer to [Getting Started on Development](Getting-Started-on-Development) otherwise.
 
-# Core Material
-## 1. Programming Principles
-Do you know code? If you understand methods/functions, operators, parameters/arguments, if/else, for loops, while loops, operators, arrays, dictionaries/maps, and objects you're pretty much set. If not, there are plenty of free resources out there and these are some of the ones we recommend. See [[Team Specific Material|#team-specific-material]] to see what languages each team uses.
+# Development Teams
+There are 3 development teams in the project:
+* Web
+  * Front end - Deals with what the user sees
+  * Back end - Deals with providing the data to the front end and mobile apps
+* Android
+* iOS
 
-### Codecademy
-[[Codecademy|http://www.codecademy.com]] uses interactive tutorials. Everything you learn is on their website, there are no downloads involved and is a great choice if you're looking to learn something fast.
+As of January 2017, only the Web application is in development.
 
-* [[Python|https://www.codecademy.com/tracks/python]]
-* [[HTML/CSS|https://www.codecademy.com/learn/web]] + [[JavaScript|https://www.codecademy.com/tracks/learn-java]]
-* [[Java|https://www.codecademy.com/tracks/learn-java]]
+In any case, each team uses its own set of tools/languages apart from the terminal and Git. Each team also has its own repository as the code is independent of each other. For the team you choose to contribute to, it's important to familiarize yourself with their code base and the languages/tools used. Each
 
-### Udacity
-[[Udacity|http://www.udacity.com]] uses course-structured video tutorials. Their courses take longer than Codecademy but in general provide a deeper understanding of what you're learning.
-
-These courses can be finished in under 6 weeks:
-* [[Programming Foundations with Python|https://www.udacity.com/course/programming-foundations-with-python--ud036]]
-* [[Udacity's Android Development for Beginners|https://www.udacity.com/course/android-development-for-beginners--ud837]]
-* [[Intro to HTML and CSS|https://www.udacity.com/course/intro-to-html-and-css--ud304]] + [[Javascript Basics|https://www.udacity.com/course/javascript-basics--ud804]]
-* [[Java Programming Basics|https://www.udacity.com/course/java-programming-basics--ud282]]
-
-These are fully fledged computer science courses you could complete in a few months:
-* [[Intro to Java Programming|https://www.udacity.com/course/intro-to-java-programming--cs046]]
-* [[Intro to Computer Science|https://www.udacity.com/course/intro-to-computer-science--cs101]]
-
-### Other websites
-There are other great websites for learning too. Feel free to try any of them out. Some of these are paid-only though. All of these websites also provide paid options where you get more material and get online help too. It's an investment worth making if you're trying to self-teach yourself.
-[[CodeSchool|https://www.codeschool.com/]]
-[[TeamTreehouse|https://teamtreehouse.com/]]
-[[More links here|http://learntocodewith.me/posts/code-for-free/]]
-
-## 2. The Command Line
-The terminal/command line/unix is important to learn as it provides a way for us to manage things locally, automate tasks, and manage a computer on the other side of the internet. For our project though, you just need to be familiar with the basic commands [here](Terminal-Cheatsheet).
-
-### Where To Follow Along
-**macOS/Linux**: Use your Terminal application (already installed).
-**Windows**: Use [[Git Bash|https://git-for-windows.github.io/]].
-
-### Tutorials
-* [[Unix Tutorial|http://www.ee.surrey.ac.uk/Teaching/Unix/]] - Tutorials 1-4 are most essential. You can optionally do the rest to learn how to use it more effectively though (Skip Tutorial 7 though)
-* Codecademy's [[Learn the Command Line|https://www.codecademy.com/learn/learn-the-command-line]]
-* Udacity's [[Linux Command Line Basics|https://www.udacity.com/course/linux-command-line-basics--ud595]]
-
-## 3. Git + GitHub
-Git is essential for version control and collaboration. It's the reason why you're even reading this.
-
-### Tutorials
-Like the command line, you just need to know the basics about Git and GitHub to start using it. Our cheatsheet [here](Git-Cheatsheet).
-* Udacity's [[How to Use Git and GitHub|https://www.udacity.com/course/how-to-use-git-and-github--ud775]]
-* Codecademy's [[Learn Git|https://www.codecademy.com/learn/learn-git]] + [[GitHub Hello World|https://guides.github.com/activities/hello-world/]]
-* [[Git Simulation|https://try.github.io/levels/1/challenges/1]] + [[GitHub Hello World|https://guides.github.com/activities/hello-world/]]
-
-### Reference
-Git is admittedly hard to grasp because there's so much you can do with it. So, check these out if you need help understanding how it works or remembering something
-* [[Our Cheatsheet|Git-Cheatsheet]]
-* [[Git - The Simple Guide|http://rogerdudler.github.io/git-guide/]]
-* [[Visual Git Guide|http://marklodato.github.io/visual-git-guide/index-en.html]]
-* [[Become a Git guru|https://www.atlassian.com/git/tutorials/]]
-* [[Pro Git|https://git-scm.com/book/en/v2]]
-
-# Team-Specific Material
-Each team uses its own set of tools/languages apart from the command line and Git. It's important to familiarize yourself with those languages.
+Additionally, each team has its own Wiki for documentation specific to the project. Any documentation that pertains to all repos will be found in this Wiki however.
 
 ## Web Development
-The web application consists of a full-stack framework called Django. "full-stack" just means that it manages the data itself to the website you see and interact with. The web team is divided into two: the frontend and backend subteams. The frontend subteam deals with the user interface and interaction whereas the backend subteam deals with managing the data and providing an interface to which the mobile teams can talk to.
+**Repository**: https://github.com/beyondhb1079/undocuscholar-web
 
-### Languages/Frameworks
-* Python
-* Django
-* HTML/CSS/Javascript (Frontend only)
-* HTTP APIs + JSON (Backend only)
+The web application consists of a full-stack web framework called Django. "full-stack" just means that it manages the data itself to the website you see and interact with and also manages the web interface. The web team is divided into two: the frontend and backend subteams. The frontend subteam deals with the user interface and interaction whereas the backend subteam deals with managing the data and providing an API the Android/iOS teams can use. Listed here is learning material relevant to web development.
 
-### Tools
-* PyCharm
+### Python
+This is the programming language Django is built on top of. If you're not familiar with Python, [Codecademy](http://codecademy.com/learn/python) has a great interactive tutorial to get you familiar with it. It should be easy to follow for any programmer. Do note however, this tutorial uses Python 2, whereas our project uses Python 3. The syntax is similar enough to use this tutorial, but do note the [differences](http://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html). Additionally, it should be pretty easy to Google how to do anything in Python.
+
+#### How to Contribute
+Once you know Python, or as you're learning it you should take a look at the code base, explore around, try to make sense of what you see, and review pull requests, comment on code, ask questions for understanding, etc. Having someone with limited knowledge of the code commenting on new code helps everyone write better code.
+
+#### Next Steps
+Download [PyCharm](https://www.jetbrains.com/pycharm/). It's an Integrated Development Environment built specifically for coding in Python. Also, learn about [Django](#Django)
+
+### Django
+This is the web framework our app is built on top of. You'll see why we chose to use this framework once you follow the [Django tutorial](https://docs.djangoproject.com/en/1.9/intro/install/). Django is also well documented so anything you want to do that Django might already provide is on there.
+
+#### How to Contribute
+Once you know Django, or as you're learning it, as before, you should take a look at the code base, explore around, try to make sense of what you see, and review pull requests, comment on code, ask questions for understanding, etc. Having someone with limited knowledge of the code commenting on new code helps everyone write better code.
+
+#### Next Steps
+Go to the [Developer Setup](Developer Setup) page to get your machine setup with the project. Learn about HTML/CSS if you're doing frontend development and Restful APIs if you're doing backend development.
+
+### HTML/CSS (Front End)
+The Django tutorial may have assumed basic knowledge of HTML. In any case, the frontend team needs to be familiar with HTML, CSS and Javascript. [Codecademy](https://www.codecademy.com/learn/all) has a great tutorials for these and it's easy to experiment with.
+
+### Restful API (Back End)
+Essential to understanding how the data the web app has is named and will be provided to mobile apps is understanding what a _Restful API_ is. Check out the [REST API Tutorial](http://www.restapitutorial.com/) to learn all about REST APIs. Then, checkout the [Django REST Framework Tutorial](http://www.django-rest-framework.org/tutorial/1-serialization/) to learn about the REST framework we are using for UndocuScholar. Additionally, you'll see the word JSON a lot in these tutorials, it's basically syntax for describing content, but feel free to look more into it.
 
 ## Android Development
-Development has not started.
+**Repository**: https://github.com/beyondhb1079/undocuscholar-android
+
+See [Developer Learning Resources](https://github.com/beyondhb1079/undocuscholar-android/wiki/Developer-Learning-Resources) in the Android repository.
 
 ## iOS Development
-Development has not started.
+**Repository**: https://github.com/beyondhb1079/undocuscholar-ios
+
+See [Developer Learning Resources](https://github.com/beyondhb1079/undocuscholar-ios/wiki/Developer-Learning-Resources) in the iOS repository.
