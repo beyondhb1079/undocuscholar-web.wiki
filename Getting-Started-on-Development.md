@@ -84,7 +84,7 @@ Git is admittedly hard to grasp because there's so much you can do with it. So, 
 
 ## Next Steps
 So you're familiar with programming, the terminal, and Git? Sweet! Now you're ready to contribute. Check these pages out:
-* [Developer Learning Resources](Developer-Learning-Resources)
 * [Developer Setup](Dev-Setup)
+* [Developer Learning Resources](Developer-Learning-Resources)
 * [Developer Tools](Dev-Tools)
 * [Developer Workflow](Dev-Workflow)
