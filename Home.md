@@ -6,5 +6,4 @@ UndocuScholar is a Web Application for providing resources to undocumented stude
 * [Getting Started (as a contributor)](Getting-Started)
 * [Developer Learning Resources](Developer-Learning-Resources)
 * [Developer Setup](Dev-Setup)
-* [Developer Tools](Dev-Tools)
 * [Developer Workflow](Dev-Workflow)
