@@ -1,4 +1,4 @@
-**Note**: This page assumes you are familiar with coding, the terminal, and Git. Refer to [Getting Started on Development](Getting-Started-on-Development) otherwise.
+**Note**: This page assumes you are familiar with coding, the terminal, and Git. Refer to [Getting Started on Development](Getting-Started-on-Development) otherwise. Additionally, you must be [set up](Dev-Setup) for your team.
 
 # Development Teams
 There are 3 development teams in the project:
@@ -23,19 +23,19 @@ The web application consists of a full-stack web framework called Django. "full-
 This is the programming language Django is built on top of. If you're not familiar with Python, [Codecademy](http://codecademy.com/learn/python) has a great interactive tutorial to get you familiar with it. It should be easy to follow for any programmer. Do note however, this tutorial uses Python 2, whereas our project uses Python 3. The syntax is similar enough to use this tutorial, but do note the [differences](http://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html). Additionally, it should be pretty easy to Google how to do anything in Python.
 
 #### How to Contribute
-Once you know Python, or as you're learning it you should take a look at the code base, explore around, try to make sense of what you see, and review pull requests, comment on code, ask questions for understanding, etc. Having someone with limited knowledge of the code commenting on new code helps everyone write better code.
+As you're learning Python you should take a look at our code, explore around, try to make sense of what you see (at least understanding the syntax), and review pull requests, commenting on code, asking questions for understanding, etc. Having someone with limited knowledge of the code commenting on new code helps everyone write better code.
 
 #### Next Steps
-Download [PyCharm](https://www.jetbrains.com/pycharm/). It's an Integrated Development Environment built specifically for coding in Python. Also, learn about [Django](#Django)
+Explore the code and ask questions. If there are any [pull requests](https://github.com/beyondhb1079/undocuscholar-web/pulls), view them and ask about any Python syntax you don't understand (Don't worry if you don't understand the Django framework library yet).
 
 ### Django
 This is the web framework our app is built on top of. You'll see why we chose to use this framework once you follow the [Django tutorial](https://docs.djangoproject.com/en/1.9/intro/install/). Django is also well documented so anything you want to do that Django might already provide is on there.
 
 #### How to Contribute
-Once you know Django, or as you're learning it, as before, you should take a look at the code base, explore around, try to make sense of what you see, and review pull requests, comment on code, ask questions for understanding, etc. Having someone with limited knowledge of the code commenting on new code helps everyone write better code.
+As you're learning Django, as before, you should take a look at the code base, explore around, try to make sense of what you see, and review pull requests, comment on code, ask questions for understanding, etc. Having someone with limited knowledge of the code commenting on new code helps everyone write better code.
 
 #### Next Steps
-Go to the [Developer Setup](Developer Setup) page to get your machine setup with the project. Learn about HTML/CSS if you're doing frontend development and Restful APIs if you're doing backend development.
+Learn about HTML/CSS if you're doing frontend development and Restful APIs if you're doing backend development.
 
 ### HTML/CSS (Front End)
 The Django tutorial may have assumed basic knowledge of HTML. In any case, the frontend team needs to be familiar with HTML, CSS and Javascript. [Codecademy](https://www.codecademy.com/learn/all) has a great tutorials for these and it's easy to experiment with.
