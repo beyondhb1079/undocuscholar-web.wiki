@@ -17,4 +17,4 @@ From the scholarship list, search and select the one to update. Update scholarsh
 ## Verifying a Scholarship
 From the scholarship list, on the right filter the results by the UNVERIFIED _Scholarship Status_ field. Select a scholarship, check the link associated with it and verify information is correct. If not, update the outdated fields. Once all information is verified to be correct, set the *Scholarship Status* field to VERIFIED and click _Save_.
 
-**Notes**: See sections above for notes on the _Award Amount_ field.
+**Notes**: See sections above for notes on the _Award Amount_ field. _Additionally_, if you see a "scholarship" is really a collection of scholarships with different award amounts and different eligibility requirements please create scholarship entries for all of them if they don't already exist :)
