@@ -37,6 +37,9 @@ As you're learning Django, as before, you should take a look at the code base, e
 #### Next Steps
 Learn about HTML/CSS if you're doing frontend development and Restful APIs if you're doing backend development.
 
+### URIs
+HTTP is the basic protocol of internet as seen by a web browser or a web application so it's good to understand how the URLs are formed. Check the [Wikipedia article](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) to learn all about it.
+
 ### HTML/CSS (Front End)
 The Django tutorial may have assumed basic knowledge of HTML. In any case, the frontend team needs to be familiar with HTML, CSS and Javascript. [Codecademy](https://www.codecademy.com/learn/all) has a great tutorials for these and it's easy to experiment with.
 
